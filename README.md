@@ -73,13 +73,4 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashwanth-1341&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashwanth-1341&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
-</p>
-
----
-
 <p align="center">📫 Open to <b>working-student roles</b> and collaborations in <b>robotics, AI and automation</b>. Let's connect!</p>
