@@ -59,13 +59,6 @@
 | 🦾 **[Franka Colour-Sorting Robot](https://github.com/yashwanth-1341/franka-color-sorting-robot)** | 7-DoF robot arm that detects and sorts coloured objects around obstacles | ROS 2, MoveIt 2, OpenCV |
 | 🛰️ **[Edge-Avoiding Robot](https://github.com/yashwanth-1341/Autonomous-Edge-Avoiding-Robot)** | Mobile robot that uses a tilted lidar to detect table edges and avoid falling | ROS 2, Gazebo, LiDAR |
 
-**Full-stack & systems**
-
-| Project | What it does | Tech |
-|---|---|---|
-| 📚 **[EBookEngine](https://github.com/yashwanth-1341/EBookEngine)** | Browse and download eBooks across genres ([live demo](https://ebookengine.netlify.app/)) | React, Tailwind, Node.js |
-| 💬 **[Chat App in C++](https://github.com/yashwanth-1341/Chat-App-cpp)** | Multi-client chat application over sockets | C++, Winsock |
-
 ---
 
 ### 💼 Highlights from my work
