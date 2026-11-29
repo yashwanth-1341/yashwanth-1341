@@ -1,25 +1,85 @@
-<h1 align="center">Hi 👋, I'm Yashwanth</h1>
-<h3 align="center">With a love for software development, I’m committed to building efficient, impactful solutions that solve real-world problems, transforming ideas into powerful, user-friendly applications, always eager to learn and innovate</h3>
-<img align="right" alt="Coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvferep9ZLWYVo_8gZwUKbwpnz6jDF6pmuoQ&s">
+<h1 align="center">Hi, I'm Yashwanth Prasad 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yashwanth-1341&label=Profile%20views&color=0e75b6&style=flat" alt="yashwanth-1341" /> </p>
-
-- 🌱 I’m currently learning **React,AWS,Docker and Kubernetes**
-
-- 👨‍💻 All of my projects are available at [https://github.com/yashwanth-1341?tab=repositories](https://github.com/yashwanth-1341?tab=repositories)
-
-- 📫 How to reach me **yashwanth.1341@gmail.com**
-
-- ⚡ Fun fact **When I’m not coding, I’m probably thinking about how to optimize my code!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/yashwanth1341" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yashwanth1341" height="30" width="40" /></a>
+<p align="center">
+  <b>Software Engineer · M.Sc. Computer Science @ KIT · Robotics · AI · Automation</b><br>
+  I build software that connects AI with the physical world: robots, drones, digital twins and smart workflows.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yashwanth-bl/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://yash1341-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio"></a>
+  <a href="mailto:yashwanth.1341@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yashwanth-1341&show_icons=true&locale=en&layout=compact" alt="yashwanth-1341" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yashwanth-1341&show_icons=true&locale=en" alt="yashwanth-1341" /></p>
+### 🙋 About me
+
+- 🎓 Studying **M.Sc. Computer Science at Karlsruhe Institute of Technology (KIT)**, Germany
+- 🔬 **Student Research Assistant** at KIT's Institute for Industrial Production: city-scale **LiDAR & 3D point-cloud** processing
+- 🏭 **Working Student at Blechnext**: process automation and manufacturing software
+- 💼 **2+ years as a Software Developer** at Aurigo Software Technologies (LLM pipelines, ML, SAP integration)
+- 🏆 Two-time **Bravo Award** winner for high-impact engineering
+- 🤖 Interested in **robotics, embodied AI, simulation and intelligent automation**
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| 🛸 **[PX4 Drone Teleoperation](https://github.com/yashwanth-1341/px4-drone-teleop-docker)** | Fly a simulated drone with the keyboard; full ROS 2 + PX4 + Gazebo stack in one Docker container | ROS 2, PX4, Gazebo, Docker |
+| 🏭 **[Production Twin](https://github.com/yashwanth-1341/production-twin)** | Digital twin of a robot assembly cell with AI defect inspection; throughput **12.7 → 53.5 parts/h**, OEE **19% → 81%** | Python, PyTorch, SimPy, FastAPI, React, Three.js |
+| 🦾 **[Franka Colour-Sorting Robot](https://github.com/yashwanth-1341/franka-color-sorting-robot)** | 7-DoF robot arm that detects and sorts coloured objects around obstacles | ROS 2, MoveIt 2, OpenCV, Gazebo |
+| 🛰️ **[Edge-Avoiding Robot](https://github.com/yashwanth-1341/Autonomous-Edge-Avoiding-Robot)** | Mobile robot that uses a tilted lidar to detect table edges and avoid falling | ROS 2, Gazebo, LiDAR |
+| ⚙️ **[n8n LLM Workflows](https://github.com/yashwanth-1341/n8n-workflows)** | 8 ready-to-import AI workflows: feedback triage, issue routing, transcript → user stories | n8n, OpenAI API, Slack, Jira |
+
+---
+
+### 💼 Highlights from my work
+
+- ⚡ Sped up a city-scale **LiDAR** tree-detection pipeline from **10+ minutes to 88 seconds**
+- 🤖 Built an **LLM document pipeline** used across **8,000+ projects**, cutting manual review by ~**60%**
+- 📉 Reduced data-migration defects by **25%** with ML-based anomaly detection
+- 🧪 Hardened a manufacturing app with **337 automated tests**
+
+---
+
+### 🛠️ Tech stack
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts&theme=dark" alt="Languages">
+
+**AI · Robotics · Simulation**<br>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+<img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+<img src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square">
+<img src="https://img.shields.io/badge/PX4-0A1F44?style=flat-square">
+<img src="https://img.shields.io/badge/MoveIt%202-333333?style=flat-square">
+<img src="https://img.shields.io/badge/MuJoCo-1F6FEB?style=flat-square">
+<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black">
+<img src="https://img.shields.io/badge/LLMs%20%26%20RAG-412991?style=flat-square&logo=openai&logoColor=white">
+
+**Backend · Data · DevOps**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,react,postgres,mongodb,redis,docker,kubernetes,aws,azure,git,grafana,prometheus&theme=dark" alt="Backend and DevOps">
+
+**Automation · Enterprise**<br>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
+<img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white">
+<img src="https://img.shields.io/badge/SAP%20S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white">
+<img src="https://img.shields.io/badge/SAP%20BTP-0FAAFF?style=flat-square&logo=sap&logoColor=white">
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashwanth-1341&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashwanth-1341&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
+</p>
+
+---
+
+<p align="center">📫 Open to <b>working-student roles</b> and collaborations in <b>robotics, AI and automation</b>. Let's connect!</p>
